@@ -20,9 +20,10 @@ jobs:
           gradle-version: 9.5.1
 
       - name: Build
+        working-directory: stunslam
         run: gradle build
 
       - uses: actions/upload-artifact@v4
         with:
           name: stunslam-jar
-          path: build/libs/*[!s].jar
+          path: stunslam/build/libs/*[!s].jar
